@@ -1,0 +1,82 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Imagem principal da página, com um aperto de mãos em um ambiente de advocacia.",
+      "imageUrl": "/hero1.jpg",
+      "imageHint": "lawyers handshake"
+    },
+    {
+      "id": "about-lawyer",
+      "description": "A sophisticated desk scene with a laptop displaying a website mockup, a notebook, and a pen.",
+      "imageUrl": "https://storage.googleapis.com/studiogpt-interact-scratch-space/4230d705-59ba-4700-84c4-726888fd21c4.png",
+      "imageHint": "desk mockup"
+    },
+    {
+      "id": "instagram-1",
+      "description": "Pilha de livros de direito sobre uma mesa.",
+      "imageUrl": "https://images.unsplash.com/photo-1589998059171-988d887df646?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYXclMjBib29rfGVufDB8fHx8MTcwMzk2ODg4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "law books"
+    },
+    {
+      "id": "instagram-2",
+      "description": "Mesa de escritório moderna com material de advocacia.",
+      "imageUrl": "https://images.unsplash.com/photo-1497032628192-86f99d791b7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvZmZpY2UlMjBkZXNrfGVufDB8fHx8MTcwMzk2ODg4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office desk"
+    },
+    {
+      "id": "instagram-3",
+      "description": "Martelo de juiz em uma superfície de madeira.",
+      "imageUrl": "https://images.unsplash.com/photo-1590005024724-c3c42738a599?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnYXZlbHxlbnwwfHx8fDE3MDM5Njg4ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gavel justice"
+    },
+    {
+      "id": "instagram-4",
+      "description": "Corredor de uma biblioteca de direito.",
+      "imageUrl": "https://images.unsplash.com/photo-1550327149-f5a6b79326f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYXclMjBsaWJyYXJ5fGVufDB8fHx8MTcwMzk2ODg4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "law library"
+    },
+    {
+      "id": "instagram-5",
+      "description": "Fachada de um tribunal.",
+      "imageUrl": "https://images.unsplash.com/photo-1604705532525-50a3a4163534?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3VydGhvdXNlfGVufDB8fHx8MTcwMzk2ODg4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "courthouse building"
+    },
+    {
+      "id": "instagram-6",
+      "description": "Pessoa assinando um documento legal.",
+      "imageUrl": "https://images.unsplash.com/photo-1560520655-543165b5e324?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaWduaW5nJTIwZG9jdW1lbnR8ZW58MHx8fHwxNzAzOTY4ODg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "signing document"
+    },
+    {
+      "id": "team-loiola",
+      "description": "Retrato profissional do sócio Loiola.",
+      "imageUrl": "https://images.unsplash.com/photo-1662104935762-707db0439ecd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWxlJTIwbGF3eWVyfGVufDB8fHx8MTc2OTU1Njg4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male lawyer"
+    },
+    {
+      "id": "team-bruna",
+      "description": "Dra. Bruna Siqueira palestrando em uma conferência.",
+      "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmZW1hbGUlMjBwcmVzZW50aW5nfGVufDB8fHx8MTc3MDI0NjU2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman presentation"
+    },
+    {
+      "id": "team-rana",
+      "description": "Retrato profissional da estagiária Rana.",
+      "imageUrl": "https://images.unsplash.com/photo-1659353215553-044993dcdd39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmZW1hbGUlMjBpbnRlcm58ZW58MHx8fHwxNzY5NTU2ODg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "female intern"
+    },
+    {
+      "id": "about-foreground",
+      "description": "Two lawyers in a professional meeting.",
+      "imageUrl": "https://images.unsplash.com/photo-1557318041-4290eaf63158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsYXd5ZXJzJTIwbWVldGluZ3xlbnwwfHx8fDE3Njk1NTkwOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lawyers meeting"
+    },
+    {
+      "id": "about-background",
+      "description": "Modern office wall texture.",
+      "imageUrl": "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvZmZpY2UlMjB3YWxsfGVufDB8fHx8MTc2OTU1OTA4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office wall"
+    }
+  ]
+}
